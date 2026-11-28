@@ -1,7 +1,9 @@
 #!/bin/zsh
 # agy-desktop-proxy 安装脚本
 # 作用：定位 macOS 上的 Antigravity.app，把 agy-desktop 启动函数写入 ~/.zshrc。
-# 之后在终端输入 agy-desktop，即可带着本地代理（127.0.0.1:10808）启动 Antigravity 桌面版。
+# 之后在终端输入 agy-desktop，即可带着本地代理启动 Antigravity 桌面版。
+# 注意：脚本里默认的 10808 只是示例端口，必须换成你本地代理软件实际监听的端口
+# （Clash 常见 7890、V2RayN 常见 SOCKS 10808 / HTTP 10809，以你软件设置里显示的为准）。
 # 重复运行安全：会先删除旧的同名配置块再写入，不会重复叠加。
 
 APP_PATH="/Applications/Antigravity.app"
